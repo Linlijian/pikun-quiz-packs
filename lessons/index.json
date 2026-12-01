@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "books": [
+    {
+      "id": "ago",
+      "title": "พ.ร.บ.องค์กรอัยการฯ พ.ศ. ๒๕๕๓",
+      "chapters": [
+        {
+          "id": "ago-l1",
+          "title": "ลักษณะ ๑ บททั่วไป (มาตรา ๖ - ๑๗)",
+          "file": "ago-l1.lpack",
+          "bytes": 9362145,
+          "sha256": "4efad2fd3b044e9c47e607066037cff47265d478cef9ceed98ca526fce1550ea",
+          "slides": 14,
+          "audioSeconds": 946
+        }
+      ]
+    }
+  ]
+}
