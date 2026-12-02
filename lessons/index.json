@@ -13,6 +13,96 @@
           "sha256": "4efad2fd3b044e9c47e607066037cff47265d478cef9ceed98ca526fce1550ea",
           "slides": 14,
           "audioSeconds": 946
+        },
+        {
+          "id": "ago-l2",
+          "title": "ลักษณะ ๒",
+          "file": "ago-l2.lpack",
+          "bytes": 12558033,
+          "sha256": "cc05f209a0faf90712749a1e38123a39b0da184d8aa71ba10bbc4acbbd7737d3",
+          "slides": 16,
+          "audioSeconds": 1345
+        },
+        {
+          "id": "ago-l3h1",
+          "title": "ลักษณะ ๓ หมวด ๑",
+          "file": "ago-l3h1.lpack",
+          "bytes": 13415992,
+          "sha256": "3b15a98d14907064e83234f43561ead2926de0cc2f91b5c6372a21dda591c1c6",
+          "slides": 20,
+          "audioSeconds": 1331
+        },
+        {
+          "id": "ago-l3h2",
+          "title": "ลักษณะ ๓ หมวด ๒",
+          "file": "ago-l3h2.lpack",
+          "bytes": 6775986,
+          "sha256": "3eb5ff6840d7e9d725ce3d00d8e2f2d626414ecad2d4c547b0bd4125e1cc6872",
+          "slides": 8,
+          "audioSeconds": 693
+        },
+        {
+          "id": "ago-l3h3",
+          "title": "ลักษณะ ๓ หมวด ๓",
+          "file": "ago-l3h3.lpack",
+          "bytes": 7933096,
+          "sha256": "940c46d684e12ac3cab659deef29435f6d42ea7e55fe49328ed59b0be1decb2f",
+          "slides": 7,
+          "audioSeconds": 865
+        },
+        {
+          "id": "ago-l4h1",
+          "title": "ลักษณะ ๔ หมวด ๑",
+          "file": "ago-l4h1.lpack",
+          "bytes": 10365393,
+          "sha256": "a6405cdf730d5810ff6ccf7a8e6189f7424d791670df3fc382e954236813642b",
+          "slides": 16,
+          "audioSeconds": 1056
+        },
+        {
+          "id": "ago-l4h2",
+          "title": "ลักษณะ ๔ หมวด ๒",
+          "file": "ago-l4h2.lpack",
+          "bytes": 14911317,
+          "sha256": "4959e89e3282dea3392e65619f0becb35b9f22472647c15986005544e211af92",
+          "slides": 11,
+          "audioSeconds": 1560
+        },
+        {
+          "id": "ago-l4h3",
+          "title": "ลักษณะ ๔ หมวด ๓",
+          "file": "ago-l4h3.lpack",
+          "bytes": 10014933,
+          "sha256": "3bb15b94a656c07a6a87663f5135be1c4f3489f21bdad8ce2847334ddee87274",
+          "slides": 6,
+          "audioSeconds": 1168
+        },
+        {
+          "id": "ago-l4h4",
+          "title": "ลักษณะ ๔ หมวด ๔",
+          "file": "ago-l4h4.lpack",
+          "bytes": 12433489,
+          "sha256": "058ee7f04597afb12beca4207fc1966c62af99cabf9372c679e2e06ab38a953e",
+          "slides": 9,
+          "audioSeconds": 1417
+        },
+        {
+          "id": "ago-l5h5",
+          "title": "ลักษณะ ๕ หมวด ๕",
+          "file": "ago-l5h5.lpack",
+          "bytes": 8122363,
+          "sha256": "2f4e9b06835faacd71f069b85258fc1e271e0d69c17a79967e0dcfb853139e9f",
+          "slides": 6,
+          "audioSeconds": 911
+        },
+        {
+          "id": "ago-tr",
+          "title": "บทเฉพาะกาล",
+          "file": "ago-tr.lpack",
+          "bytes": 12073376,
+          "sha256": "d4bdb07f7b0782f23d9ee1973cad756e10ccc1421645701e48fa08efc6e48662",
+          "slides": 11,
+          "audioSeconds": 1385
         }
       ]
     }
