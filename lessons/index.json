@@ -3,7 +3,7 @@
   "books": [
     {
       "id": "ago",
-      "title": "พ.ร.บ.องค์กรอัยการฯ พ.ศ. ๒๕๕๓",
+      "title": "พ.ร.บ.ระเบียบข้าราชการฝ่ายอัยการ พ.ศ. ๒๕๕๓",
       "chapters": [
         {
           "id": "ago-l1",
@@ -16,7 +16,7 @@
         },
         {
           "id": "ago-l2",
-          "title": "ลักษณะ ๒",
+          "title": "ลักษณะ ๒ คณะกรรมการอัยการ (มาตรา ๑๘ - ๓๑)",
           "file": "ago-l2.lpack",
           "bytes": 12558033,
           "sha256": "cc05f209a0faf90712749a1e38123a39b0da184d8aa71ba10bbc4acbbd7737d3",
@@ -25,7 +25,7 @@
         },
         {
           "id": "ago-l3h1",
-          "title": "ลักษณะ ๓ หมวด ๑",
+          "title": "ลักษณะ ๓ หมวด ๑ การบรรจุ แต่งตั้ง และเลื่อนเงินเดือน (มาตรา ๓๒ - ๔๘)",
           "file": "ago-l3h1.lpack",
           "bytes": 13415992,
           "sha256": "3b15a98d14907064e83234f43561ead2926de0cc2f91b5c6372a21dda591c1c6",
@@ -34,7 +34,7 @@
         },
         {
           "id": "ago-l3h2",
-          "title": "ลักษณะ ๓ หมวด ๒",
+          "title": "ลักษณะ ๓ หมวด ๒ อัยการผู้ช่วย (มาตรา ๔๙ - ๕๔)",
           "file": "ago-l3h2.lpack",
           "bytes": 6775986,
           "sha256": "3eb5ff6840d7e9d725ce3d00d8e2f2d626414ecad2d4c547b0bd4125e1cc6872",
@@ -43,7 +43,7 @@
         },
         {
           "id": "ago-l3h3",
-          "title": "ลักษณะ ๓ หมวด ๓",
+          "title": "ลักษณะ ๓ หมวด ๓ การพ้นจากตำแหน่ง (มาตรา ๕๕ - ๕๙)",
           "file": "ago-l3h3.lpack",
           "bytes": 7933096,
           "sha256": "940c46d684e12ac3cab659deef29435f6d42ea7e55fe49328ed59b0be1decb2f",
@@ -52,7 +52,7 @@
         },
         {
           "id": "ago-l4h1",
-          "title": "ลักษณะ ๔ หมวด ๑",
+          "title": "ลักษณะ ๔ หมวด ๑ วินัย (มาตรา ๖๐ - ๗๓)",
           "file": "ago-l4h1.lpack",
           "bytes": 10365393,
           "sha256": "a6405cdf730d5810ff6ccf7a8e6189f7424d791670df3fc382e954236813642b",
@@ -61,7 +61,7 @@
         },
         {
           "id": "ago-l4h2",
-          "title": "ลักษณะ ๔ หมวด ๒",
+          "title": "ลักษณะ ๔ หมวด ๒ การดำเนินการทางวินัย (มาตรา ๗๔ - ๘๒)",
           "file": "ago-l4h2.lpack",
           "bytes": 14911317,
           "sha256": "4959e89e3282dea3392e65619f0becb35b9f22472647c15986005544e211af92",
@@ -70,7 +70,7 @@
         },
         {
           "id": "ago-l4h3",
-          "title": "ลักษณะ ๔ หมวด ๓",
+          "title": "ลักษณะ ๔ หมวด ๓ การรักษาจริยธรรมและจรรยา (มาตรา ๘๓)",
           "file": "ago-l4h3.lpack",
           "bytes": 10014933,
           "sha256": "3bb15b94a656c07a6a87663f5135be1c4f3489f21bdad8ce2847334ddee87274",
@@ -79,7 +79,7 @@
         },
         {
           "id": "ago-l4h4",
-          "title": "ลักษณะ ๔ หมวด ๔",
+          "title": "ลักษณะ ๔ หมวด ๔ การลงโทษ (มาตรา ๘๔ - ๙๐)",
           "file": "ago-l4h4.lpack",
           "bytes": 12433489,
           "sha256": "058ee7f04597afb12beca4207fc1966c62af99cabf9372c679e2e06ab38a953e",
@@ -87,8 +87,44 @@
           "audioSeconds": 1417
         },
         {
+          "id": "ago-l5h1",
+          "title": "ลักษณะ ๕ หมวด ๑ ข้าราชการธุรการ (มาตรา ๙๑ - ๙๒)",
+          "file": "ago-l5h1.lpack",
+          "bytes": 11564634,
+          "sha256": "029abe03bfbed60ab40fa936da423dcbce6d31a38461a2faae3f12e715fb9b06",
+          "slides": 7,
+          "audioSeconds": 1284
+        },
+        {
+          "id": "ago-l5h2",
+          "title": "ลักษณะ ๕ หมวด ๒ การสรรหา บรรจุ และแต่งตั้ง (มาตรา ๙๓ - ๑๐๐)",
+          "file": "ago-l5h2.lpack",
+          "bytes": 12554180,
+          "sha256": "82266f7419482ab629cabfbd2d36b51127cda519b6ef3cca57eb9bc00c090250",
+          "slides": 10,
+          "audioSeconds": 1387
+        },
+        {
+          "id": "ago-l5h3",
+          "title": "ลักษณะ ๕ หมวด ๓ การพัฒนาคุณภาพในการดำเนินคดี (มาตรา ๑๐๑)",
+          "file": "ago-l5h3.lpack",
+          "bytes": 9950568,
+          "sha256": "186a690cdacb627713b88ae18d261926ddd9fd47f8263975dd7a7698a101cc0c",
+          "slides": 7,
+          "audioSeconds": 1107
+        },
+        {
+          "id": "ago-l5h4",
+          "title": "ลักษณะ ๕ หมวด ๔ วินัยและการร้องทุกข์ (มาตรา ๑๐๒)",
+          "file": "ago-l5h4.lpack",
+          "bytes": 6575122,
+          "sha256": "bd5f8ab3b21c9cb0cf3b06fb73d2aefbd493a671790c7f9324bf8cfc63f84c22",
+          "slides": 5,
+          "audioSeconds": 755
+        },
+        {
           "id": "ago-l5h5",
-          "title": "ลักษณะ ๕ หมวด ๕",
+          "title": "ลักษณะ ๕ หมวด ๕ การรักษาจริยธรรมและจรรยา (มาตรา ๑๐๓)",
           "file": "ago-l5h5.lpack",
           "bytes": 8122363,
           "sha256": "2f4e9b06835faacd71f069b85258fc1e271e0d69c17a79967e0dcfb853139e9f",
@@ -97,12 +133,54 @@
         },
         {
           "id": "ago-tr",
-          "title": "บทเฉพาะกาล",
+          "title": "บทเฉพาะกาล (มาตรา ๑๐๔ - ๑๑๒)",
           "file": "ago-tr.lpack",
           "bytes": 12073376,
           "sha256": "d4bdb07f7b0782f23d9ee1973cad756e10ccc1421645701e48fa08efc6e48662",
           "slides": 11,
           "audioSeconds": 1385
+        }
+      ]
+    },
+    {
+      "id": "ppo",
+      "title": "พ.ร.บ.องค์กรอัยการและพนักงานอัยการ พ.ศ. ๒๕๕๓",
+      "chapters": [
+        {
+          "id": "ppo-h0",
+          "title": "บททั่วไป และหมวด ๑ องค์กรอัยการ (มาตรา ๑ - ๘)",
+          "file": "ppo-h0.lpack",
+          "bytes": 8744231,
+          "sha256": "d9e46e0827dd72c0f5aa61d1a7336040bb7647d89e73cfe4e8c540182af236e5",
+          "slides": 12,
+          "audioSeconds": 934
+        },
+        {
+          "id": "ppo-h2",
+          "title": "หมวด ๒ พนักงานอัยการ (มาตรา ๙ - ๒๒)",
+          "file": "ppo-h2.lpack",
+          "bytes": 15498762,
+          "sha256": "f71eec7471eb05cf74a770a51c9f912b28b4ccd119cda083fcc919a5db8decb2",
+          "slides": 17,
+          "audioSeconds": 1665
+        },
+        {
+          "id": "ppo-h3",
+          "title": "หมวด ๓ สำนักงานอัยการสูงสุด (มาตรา ๒๓ - ๒๗)",
+          "file": "ppo-h3.lpack",
+          "bytes": 13839207,
+          "sha256": "7f01a4e35c83e88714d116007640894b2d97888f22443aac6bbf8dd68b7d14e9",
+          "slides": 7,
+          "audioSeconds": 1579
+        },
+        {
+          "id": "ppo-tr",
+          "title": "บทเฉพาะกาล (มาตรา ๒๘ - ๓๑)",
+          "file": "ppo-tr.lpack",
+          "bytes": 10616137,
+          "sha256": "2a4bbdb1047956bf462a60cfe391634562eaccd7ded2de997e818a2b8f3956f2",
+          "slides": 7,
+          "audioSeconds": 1212
         }
       ]
     }
