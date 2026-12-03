@@ -83,13 +83,13 @@
     },
     {
       "packId": "proc-1",
-      "version": 1,
+      "version": 2,
       "title": "ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. ๒๕๖๐",
       "subject": "ระเบียบพัสดุภาครัฐ ๒๕๖๐",
-      "questions": 216,
-      "file": "packs/proc-1-v1.pack",
-      "bytes": 416311,
-      "sha256": "0f1596c30dcbca704b58901c504b915a094398ea2bad37446bd39aef653e13d8"
+      "questions": 254,
+      "file": "packs/proc-1-v2.pack",
+      "bytes": 476717,
+      "sha256": "42e50bbbe7a2114015ad1d0637ed01e303d32b98d5824ad1ed0dc7980bd9450c"
     },
     {
       "packId": "proc-2",
