@@ -93,13 +93,13 @@
     },
     {
       "packId": "proc-2",
-      "version": 1,
+      "version": 2,
       "title": "ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. ๒๕๖๐ ระดับยาก",
       "subject": "ระเบียบพัสดุภาครัฐ ๒๕๖๐",
-      "questions": 204,
-      "file": "packs/proc-2-v1.pack",
-      "bytes": 459296,
-      "sha256": "f28424b60fdb0c67bf2660f8ab8a016dd95e3d6ca6bf8639f7b98dd20463d39b"
+      "questions": 245,
+      "file": "packs/proc-2-v2.pack",
+      "bytes": 536853,
+      "sha256": "1577bb832e573e37ed468fe6d7f3291e3c00288073ed11df1dbf9a111275c722"
     },
     {
       "packId": "saraban-1",
